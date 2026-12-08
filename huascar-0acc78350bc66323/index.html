@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es" class="js">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huáscar · Propuesta de campaña</title>
+<meta name="claude:search" content="Ficha de estrategia de video para el restaurante Huáscar, para presentar en voz alta: qué funcionó y qué no, la idea de la serie Peruanismos, el cambio de son montuno a mambo, los recursos visuales con cuadros de referencia y los nueve videos aprobados. Fondo blanco, letras negras grandes y muy poco texto, como una presentación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;800&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+/* VOICE: presentación que se explica en voz alta; casi sin texto
+   IDEA: las láminas de la marca Huáscar, en blanco y negro
+   PICTURE: los cuadros de referencia y el video del fogón
+   COLOUR and TYPE: blanco, negro y un toque terracota; Open Sans ExtraBold llena o en contorno, y una palabra a mano
+   LAYOUT: una lámina por idea, títulos grandes, una columna */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111);--ink:light-dark(#111,#f2f2f2);--soft:light-dark(#666,#aaa);--line:light-dark(#e6e6e6,#333);--acc:#C0583A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+section{max-width:1100px;margin:0 auto;padding:clamp(56px,10vw,120px) max(5vw,20px);border-bottom:1px solid var(--line)}
+h1,h2{font-weight:800;text-transform:uppercase;letter-spacing:-.01em;margin:0;line-height:1;text-wrap:balance}
+h1{font-size:clamp(48px,12vw,140px)}
+h2{font-size:clamp(34px,6.5vw,76px);margin-bottom:28px}
+.out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.hand{font-family:Yellowtail,cursive;color:var(--acc);text-transform:none;font-weight:400;font-size:.62em;letter-spacing:0}
+.sub{font-size:clamp(20px,2.6vw,28px);margin:24px 0 0;max-width:24ch;line-height:1.25}
+.small{font-size:14px;color:var(--soft);margin-top:20px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.stat b{display:block;font-size:clamp(56px,10vw,110px);font-weight:800;line-height:1}
+.stat span{font-size:20px;display:block;margin-top:8px;max-width:22ch}
+.big{list-style:none;padding:0;margin:0}
+.big li{font-size:clamp(24px,4vw,44px);font-weight:800;line-height:1.15;padding:14px 0;border-top:1px solid var(--line)}
+.big li small{display:block;font-size:16px;font-weight:400;color:var(--soft)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px}
+.three div{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.05;text-transform:uppercase}
+.three p{font-size:17px;font-weight:400;text-transform:none;margin:10px 0 0;color:var(--soft)}
+.vs{width:100%;border-collapse:collapse}
+.vs td{padding:16px 0;border-top:1px solid var(--line);font-size:clamp(18px,2.4vw,24px);vertical-align:top}
+.vs td:first-child{font-size:14px;color:var(--soft);width:7em;padding-top:22px}
+.vs .from{color:var(--soft);text-decoration:line-through;text-decoration-thickness:1px;padding-right:20px}
+.vs .to{font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:28px 20px}
+figure{margin:0}
+.grid img,.grid video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+figcaption{font-size:16px;font-weight:800;margin-top:10px;line-height:1.25}
+.feature{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:center;margin-bottom:64px}
+.feature p{font-size:clamp(22px,3vw,32px);font-weight:800;line-height:1.15;margin:0}
+.list{counter-reset:n;list-style:none;padding:0;margin:0}
+.list li{counter-increment:n;display:grid;grid-template-columns:2.2em 1fr;gap:8px;font-size:clamp(20px,3vw,30px);font-weight:800;line-height:1.2;padding:14px 0;border-top:1px solid var(--line)}
+.list li::before{content:counter(n);color:var(--acc)}
+.list small{display:block;font-size:15px;font-weight:400;color:var(--soft);margin-top:4px}
+.wide{grid-column:1/-1}.wide img{aspect-ratio:auto;object-fit:contain;background:none}
+.lines{list-style:none;padding:0;margin:0 0 48px}
+.lines li{font-size:clamp(22px,3.4vw,36px);font-weight:800;line-height:1.15;padding:12px 0;border-top:1px solid var(--line)}
+html.js section>*{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+html.js section.on>*{opacity:1;transform:none}
+html.js section.on>*:nth-child(2){transition-delay:.12s}html.js section.on>*:nth-child(3){transition-delay:.24s}html.js section.on>*:nth-child(4){transition-delay:.36s}
+@media(prefers-reduced-motion:reduce){html.js section>*{opacity:1;transform:none;transition:none}}
+.types{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:32px;margin-bottom:12px}@media(max-width:800px){.types{grid-template-columns:1fr}}.m-gente{position:absolute;left:8%;bottom:7%;margin:0;color:#fff;font-family:Yellowtail,cursive;font-size:15cqw;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.55)}.m-gente small{display:block;font-size:.5em}
+.types h3,.t3{font-size:clamp(22px,3vw,30px);font-weight:800;text-transform:uppercase;margin:18px 0 6px}
+.t3{margin-top:56px}
+.types>div>p{margin:0;font-size:17px;max-width:32ch}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mock{container-type:inline-size;position:relative;aspect-ratio:4/5;overflow:hidden;background:#000}
+.mock img{width:100%;height:100%;object-fit:cover;display:block}
+.m-frase{position:absolute;left:8%;right:8%;bottom:8%;margin:0;color:#fff;font-weight:800;text-transform:uppercase;font-size:9cqw;line-height:1.02;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.m-pres{position:absolute;left:8%;right:8%;top:7%;margin:0;color:#fff;font-weight:800;text-transform:uppercase;font-size:13cqw;line-height:.95;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.m-pres span{display:block;font-family:Yellowtail,cursive;text-transform:none;font-weight:400;font-size:.42em;margin-bottom:6px}
+.mock svg{position:absolute;inset:0;width:100%;height:100%}
+.mock svg path{stroke:#fff;stroke-width:.6;fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.mock svg path{stroke-width:2}
+.lab{position:absolute;color:#fff;font-family:Yellowtail,cursive;font-size:7.5cqw;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.lines li small{display:block;font-size:16px;font-weight:400;color:var(--soft);margin-top:4px}
+.cols2{columns:2 280px;column-gap:40px;padding-left:1.4em;margin:0;font-size:clamp(18px,2.2vw,22px);font-weight:800}
+.cols2 li{break-inside:avoid;padding:6px 0}
+@media(max-width:700px){.types{grid-template-columns:1fr}}
+.vseq{margin:56px 0 0}
+.vseq h3{display:grid;grid-template-columns:2.2em 1fr;font-size:clamp(20px,3vw,30px);font-weight:800;line-height:1.2;margin:0 0 12px}
+.vseq h3 span{color:var(--acc)}
+.guion{border-left:3px solid var(--acc);padding:4px 0 4px 20px;margin:0 0 20px;font-size:17px;max-width:68ch}.guion p{margin:0 0 10px}.guion em{color:var(--soft)}
+.strip2{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip2 figure{flex:0 0 min(46%,200px);scroll-snap-align:start}
+.strip2 img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:6px;background:#ddd}
+.strip2 figcaption{font-size:14px;font-weight:600;color:var(--soft)}
+.cred{margin-top:48px;font-size:13px;color:var(--soft)}.cred summary{cursor:pointer;font-weight:600}.cred li{margin:4px 0}
+.vrow{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;align-items:start}.vrow video{width:100%;aspect-ratio:9/16;background:#000;border-radius:6px}.beats{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.beats figure{flex:0 0 min(60%,210px);scroll-snap-align:start}.beats img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:6px}.beats figcaption{font-size:13px;line-height:1.35;margin-top:8px;color:var(--ink)}.beats figcaption b{display:block;font-size:12px;color:var(--acc);text-transform:uppercase;letter-spacing:.02em;margin-bottom:2px}.gdet{margin:0 0 16px}.gdet summary{cursor:pointer;font-weight:800;color:var(--acc)}
+@media(max-width:640px){.vrow{grid-template-columns:1fr}.vrow video{max-width:260px}}
+@media(max-width:640px){.feature{grid-template-columns:1fr}.vs td:first-child{display:block;width:auto;padding:16px 0 0;border:0}.vs td{display:block;padding:4px 0}.vs tr{display:block;border-top:1px solid var(--line);padding-bottom:12px}}
+.vmont{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;align-items:start;margin:0 0 18px}.vmont video{width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}.vmont .nota{font-size:13px;color:#666;margin-top:6px}@media(max-width:700px){.vmont{grid-template-columns:1fr}.vmont video{max-width:320px}}.vpend{width:100%;aspect-ratio:9/16;border-radius:8px;border:1.5px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--soft);font-size:14px;text-align:center}.vpend span{font-weight:800;font-size:18px;color:var(--ink)}@media(max-width:700px){.vpend{max-width:320px}}</style>
+</head>
+<body>
+
+<section>
+<h1>Huá<span class="out">scar</span></h1>
+<p class="sub">Propuesta de campaña</p>
+<p class="small">Diciembre 2026</p>
+</section>
+
+<section>
+<h2>Lo que <span class="out">funcionó</span></h2>
+<div class="stats">
+  <div class="stat"><b>55,100</b><span>vistas sin pauta para un dato propio contado con voz: el ají de gallina «como antes».</span></div>
+  <div class="stat"><b>4×</b><span>más comentarios cuando la historia es de una persona.</span></div>
+</div>
+<p class="sub">En otras cuentas, el storytelling va ganando en la construcción de personalidad. Una buena historia le gana a muchos contenidos: solo hay que saber llevarla al momento de compra.</p>
+</section>
+
+<section>
+<h2>Lo que <span class="out">no</span></h2>
+<ul class="big">
+  <li>Los textos poéticos</li>
+  <li>Verse caro</li>
+  <li>Lo impersonal</li>
+</ul>
+</section>
+
+<section>
+<h2>La <span class="out">idea</span></h2>
+<p class="sub">Hoy Huáscar no se siente «de barrio», cercano ni muy humano.</p>
+<p class="sub">La clave no está en repetir que estamos en el barrio o que somos tu hogar, sino en <b>demostrarlo</b> con historias muy humanas que nos conecten con esa esencia y con esa comida.</p>
+</section>
+
+<section>
+<h2>Peru<span class="out">anismos</span></h2>
+<p class="sub" style="margin-bottom:32px">Palabra, expresión o uso lingüístico propio del español hablado en el Perú.</p>
+<div class="three">
+  <div>Lo que dice<p>Jergas, nombres y palabras 100 % peruanas.</p></div>
+  <div>Lo que hace<p>Actitudes propias del peruano: una chela para bajar, un trío marino para la resaca o una sopa así estemos a 40 grados.</p></div>
+  <div>Cómo cocina<p>Las particularidades de su cocina: la mezcla de ingredientes y cómo lo hace.</p></div>
+</div>
+<p class="sub">Todo esto es un peruanismo, y es el claim principal de esta campaña.</p>
+<p class="sub">Peruanismos · <span class="hand">Parte 1, Parte 2, Parte 3…</span></p>
+</section>
+
+<section>
+<h2>De son montuno <span class="out">a mambo</span></h2>
+<p class="sub">Los videos narrativos de Huáscar tienen música lenta y una narración lenta y poética. Hay que cambiarlo para retener más y contar una historia más llamativa.</p>
+<table class="vs"><tbody>
+<tr><td>Voz</td><td class="from">Un locutor poético</td><td class="to">Raúl, con su forma de hablar</td></tr>
+<tr><td>Imagen</td><td class="from">Blanco, de comercial</td><td class="to">Fotos reales, papel, mano, pizarra</td></tr>
+<tr><td>Sonido</td><td class="from">Lento, nostálgico</td><td class="to">Mambo, rumba, pachanga</td></tr>
+<tr><td>Ritmo</td><td class="from">Planos que acompañan</td><td class="to">Gancho, recuerdo, plato</td></tr>
+</tbody></table>
+</section>
+
+<section>
+<h2>Cómo se <span class="out">ve</span></h2>
+<div class="feature">
+  <video controls preload="none" playsinline poster="v/fogon-fotos-papel.jpg" src="v/fogon-fotos-papel.mp4"></video>
+  <p>Cada toma, como una foto puesta sobre papel.</p>
+</div>
+<div class="grid">
+  <figure><img src="img/pan-1.jpg" alt=""></figure>
+  <figure><img src="img/pan-3.jpg" alt=""></figure>
+  <figure><img src="img/pan-4.jpg" alt=""></figure>
+  <figure><img src="img/bod-collage.jpg" alt=""></figure>
+  <figure><img src="img/plato-2.jpg" alt=""></figure>
+  <figure><img src="img/bod-polaroid.jpg" alt=""></figure>
+  <figure><img src="img/bod-mapa.jpg" alt=""></figure>
+  <figure><img src="img/iso-documento.jpg" alt=""></figure>
+  <figure><img src="img/iso-retratos.jpg" alt=""></figure>
+  <figure><img src="img/iso-archivo.jpg" alt=""></figure>
+  <figure><img src="img/plato-3.jpg" alt=""></figure>
+  <figure><img src="img/pizarra-1.jpg" alt=""></figure>
+  <figure><img src="img/pizarra-4.jpg" alt=""></figure>
+  <figure><img src="img/chisco-3.jpg" alt=""></figure>
+  <figure><img src="img/bod-hablando.jpg" alt=""></figure>
+  <figure><img src="img/iso-maquina.jpg" alt=""></figure>
+  <figure><img src="img/pan-5.jpg" alt=""></figure>
+  <figure><img src="img/plato-4.jpg" alt=""></figure>
+</div>
+</section>
+
+<section>
+<h2>Posts y <span class="out">stories</span></h2>
+<div class="types">
+  <div>
+    <div class="mock"><img src="img/ref-plato-frase.jpg" alt=""><p class="m-frase">Aquí no se juega a la comidita.</p></div>
+    <h3>El peruanismo</h3><p>Un peruanismo sobre una foto de un plato o un detalle del local.</p>
+  </div>
+  <div>
+    <div class="pair">
+      <div class="mock"><img src="img/ref-plato-aji.jpg" alt=""><p class="m-pres"><span>Huáscar presenta</span>Ají de gallina</p></div>
+      <div class="mock"><img src="img/ref-plato-aji.jpg" alt=""><svg viewBox="0 0 100 125" preserveAspectRatio="none" aria-hidden="true"><path d="M20 20 L42 58" /><path d="M80 22 L66 56"/><path d="M20 104 L40 80"/><path d="M82 102 L70 86"/></svg><span class="lab" style="left:6%;top:9%">ají panca</span><span class="lab" style="right:5%;top:10%">aceituna</span><span class="lab" style="left:6%;bottom:9%">un toque de naranja</span><span class="lab" style="right:5%;bottom:10%">medio huevo</span></div>
+    </div>
+    <h3>Huáscar presenta</h3><p>El plato con su nombre en grande. Después, sus ingredientes señalados con flechas.</p>
+  </div>
+  <div>
+    <div class="mock"><img src="img/ref-gente.jpg" alt=""><svg viewBox="0 0 100 125" preserveAspectRatio="none" aria-hidden="true"><path d="M30 96 C 34 84, 40 72, 46 62"/></svg><p class="m-gente">Raúl<small>chef y dueño</small></p></div>
+    <h3>Huáscar y su gente</h3><p>El personal y las tomas más humanas del local: fotos intervenidas con textos escritos a mano.</p>
+  </div>
+</div>
+<p class="small">Maquetas de referencia con fotos del manual de Huáscar. El diseño final lo hace el equipo.</p>
+
+<h3 class="t3">8 posts</h3>
+<ul class="lines">
+  <li>Peruanismo 1 · «Aquí no se juega a la comidita»<small>Foto de un plato power: el tacu tacu a lo pobre.</small></li>
+  <li>Peruanismo 2 · «Apto solo para los de buen diente»<small>Foto de alguien del equipo sosteniendo un combate marino.</small></li>
+  <li>Peruanismo 3 · «Con un toque bien achorado»<small>Una persona tomando su leche de tigre, con una botella pequeña de cerveza al lado.</small></li>
+  <li>Peruanismo 4 · «Directamente desde la cocina de mi abuela»<small>Foto del bistec a lo pobre.</small></li>
+  <li>Huáscar presenta<small>Mismo principio que las stories de platos: portada con el plato y su nombre en grande, y en la siguiente lámina el plato con sus ingredientes señalados con flechas.</small></li>
+  <li>Huáscar y su gente · Navidad<small>4 fotos del equipo con adornos navideños, con el pie «Huáscar y su gente».</small></li>
+</ul>
+
+<h3 class="t3">Stories</h3>
+<ul class="lines">
+  <li>Ají de gallina<small>Portada: «Un ají de gallina como lo preparaba la abuela». Siguiente: el ají de gallina con sus ingredientes señalados.</small></li>
+  <li>Combate marino<small>Portada: «¿Qué es más power que un trío marino? Obvio: un combate marino». Siguiente: el combate marino con sus ingredientes señalados.</small></li>
+  <li>Combate criollo<small>Portada: «El plato más taipá de todo Huáscar». Siguiente: el combate criollo con sus ingredientes señalados.</small></li>
+  <li>Tallarín marisquero<small>Portada: «Con este plato conquistamos Mistura». Siguiente: el tallarín marisquero con sus ingredientes señalados.</small></li>
+  <li>Tacu tacu<small>Portada: «¿Con qué acompañas tu tacu tacu?». Siguientes: los tacu tacu con sus distintos acompañamientos.</small></li>
+  <li>Leche de tigre<small>Una lámina por cada tipo de leche de tigre.</small></li>
+  <li>Hoy no atendemos<small>Silla volteada sobre una mesa y una escoba, la cocina apagada o el local con las luces apagadas. Titular: «Hoy no atendemos. Mañana sí», como el «Hoy no fío, mañana sí». Abajo: «Te esperamos mañana en nuestro horario regular», con horarios y direcciones.</small></li>
+  <li>Cómo llegar a Huáscar<small>Lámina principal: «Cómo llegar a Huáscar», con el subtítulo «cuando estás con un filo terrible». Después, una por local: un mapa con los puntos clave y fotos en burbuja.</small></li>
+</ul>
+
+<h3 class="t3">Serie aparte: el plato del día</h3>
+<ul class="lines">
+  <li>5 stories simples, una por día<small>El día, el plato que le toca y flechas señalando sus ingredientes.</small></li>
+  <li>Lunes<small>Ají de gallina</small></li>
+  <li>Martes<small>Tallarines verdes con milanesa de pollo</small></li>
+  <li>Miércoles<small>Arroz con mariscos</small></li>
+  <li>Jueves<small>Tallarines a la huancaína con lomo saltado</small></li>
+  <li>Viernes<small>Milanesa de pollo a lo pobre</small></li>
+</ul>
+</section>
+
+<section>
+<h2>Los <span class="out">9 videos</span></h2>
+<ol class="list">
+<li><span>¿Por qué le decimos a lo pobre a algo tan rico?</span></li>
+<li><span>¿Este es un ají de gallina tradicional o no tradicional?</span></li>
+<li><span>Nadie me creía que el ají de gallina podía prepararse así.</span></li>
+<li><span>La cocina tradicional peruana no existe.</span></li>
+<li><span>La chela para la resaca.</span></li>
+<li><span>Tequeños de tamalito verde con salsa de seco.</span></li>
+<li><span>¿Por qué Huáscar?</span></li>
+<li><span>A la sazón de la abuela no le gana nadie.</span></li>
+<li><span>Así estemos a 40 grados, se come una rica sopa.</span></li>
+</ol>
+</section>
+
+<section>
+<h2>Cómo se <span class="out">vería</span></h2>
+<p class="sub">Cada video, beat por beat: la foto y la frase del guion que le toca.</p>
+<div class="vseq"><h3><span>1</span>¿Por qué le decimos a lo pobre a algo tan rico?</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v1.jpg" src="vv/v1.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>¿Por qué en Perú le decimos «a lo pobre» a algo tan rico?</p><p>Añadirle un huevo frito es bien sencillo, pero te puede elevar un plato hasta el cielo. Como este bistec a lo pobre, que no solamente tiene huevo, sino platanito frito. ¿Quién no ha comido este plato en su casa? Mi abuela lo cocinaba cuando yo era chibolo y era de mis favoritos.</p><p>¿O qué tal este? Un tacu tacu de frejoles a lo pobre. Este sí ya viene más de mi mano.</p><p>No sé a quién se le habrá ocurrido llamarlo así, «a lo pobre». Según Martha Hildebrandt, es «una denominación irónica aplicada a un abundante plato». Ay, Martita, si algo te gustaba más que estudiar, era la comida peruana.</p><p>Otros dicen que es a lo pobre porque la preparación es básica, y otros porque es un plato taipá y en los restaurantes pitucos no se come así. Pero yo te voy a decir una cosa: a mí esto no me parece para nada un plato pobre.</p><p>Ven a visitarnos en Huáscar. Te vamos a esperar con este y muchos platos más, con nuestro propio estilo.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v1-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v1-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>¿Por qué en Perú le decimos «a lo pobre» a algo tan rico?</figcaption></figure><figure><img loading="lazy" src="beats/v1-b03.jpg" alt=""><figcaption><b>Pantalla completa</b>Añadirle un huevo frito es bien sencillo, pero te puede elevar un plato hasta el cielo.</figcaption></figure><figure><img loading="lazy" src="beats/v1-b04.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>Como este bistec a lo pobre, que no solamente tiene huevo, sino platanito frito.</figcaption></figure><figure><img loading="lazy" src="beats/v1-b05.jpg" alt=""><figcaption><b>Falta foto</b>Falta: FOTO DE RAÚL DE CHIBOLO O DE SU MAMÁ COCINANDO (pedir a Raúl). «Mi abuela lo cocinaba cuando yo era chibolo y era de mis favoritos.»</figcaption></figure><figure><img loading="lazy" src="beats/v1-b06.jpg" alt=""><figcaption><b>Recortada</b>¿O qué tal este? Un tacu tacu de frejoles a lo pobre. Este sí ya viene más de mi mano.</figcaption></figure><figure><img loading="lazy" src="beats/v1-b07.jpg" alt=""><figcaption><b>Texto</b>Según Martha Hildebrandt, es «una denominación irónica aplicada a un abundante plato». Ay, Martita…</figcaption></figure><figure><img loading="lazy" src="beats/v1-b08.jpg" alt=""><figcaption><b>Sobre la mesa</b>Otros dicen que es a lo pobre porque la preparación es básica, y otros porque es un plato taipá…</figcaption></figure><figure><img loading="lazy" src="beats/v1-b09.jpg" alt=""><figcaption><b>Sobre papel</b>…y en los restaurantes pitucos no se come así.</figcaption></figure><figure><img loading="lazy" src="beats/v1-b10.jpg" alt=""><figcaption><b>Pantalla completa</b>Pero yo te voy a decir una cosa: a mí esto no me parece para nada un plato pobre.</figcaption></figure><figure><img loading="lazy" src="beats/v1-b11.jpg" alt=""><figcaption><b>Pantalla completa</b>Ven a visitarnos en Huáscar. Te vamos a esperar con este y muchos platos más.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>2</span>¿Ají de gallina tradicional o no tradicional?</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v2.jpg" src="vv/v2.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>¿Ají de gallina tradicional o no tradicional? La gente, cuando ve este plato, la verdad no sabe qué opinar. Pero cuando lo prueban, olvídate.</p><p>Aquí en Huáscar preparamos una variante que hemos bautizado como ají de gallina de antaño, y que está basada en una receta bien particular. Por ahí, hace muchos años, aprendí a hacerlo con ají panca y con un chorrito de jugo de naranja, que le da un toque muy fresco. La gente se vuelve loca cuando le decimos qué es lo que lleva.</p><p>Pero ahí es donde me pregunto: ¿existe la comida tradicional peruana? ¿Algo 100 % tradicional? Porque dice la historia que el ají de gallina originalmente era dulce. Su origen era el manjar blanco, que se hacía con gallina, azúcar, almendras y nueces. Pero cuando llegó al Perú, reemplazamos el azúcar por ají amarillo y las almendras por pecanas. Así que no sería raro que la receta de antaño sea como te la acabo de contar.</p><p>Ven a Huáscar a probar este ajicito de gallina. Te prometo que te va a sorprender.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v2-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v2-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>¿Ají de gallina tradicional o no tradicional?</figcaption></figure><figure><img loading="lazy" src="beats/v2-b03.jpg" alt=""><figcaption><b>Pantalla completa</b>La gente, cuando ve este plato, la verdad no sabe qué opinar. Pero cuando lo prueban, olvídate.</figcaption></figure><figure><img loading="lazy" src="beats/v2-b04.jpg" alt=""><figcaption><b>Sobre la mesa</b>Hace muchos años aprendí a hacerlo con ají panca y con un chorrito de jugo de naranja.</figcaption></figure><figure><img loading="lazy" src="beats/v2-b05.jpg" alt=""><figcaption><b>En la pizarra</b>Pero ahí es donde me pregunto: ¿existe la comida tradicional peruana? ¿Algo 100 % tradicional?</figcaption></figure><figure><img loading="lazy" src="beats/v2-b06.jpg" alt=""><figcaption><b>Sobre papel</b>Dice la historia que el ají de gallina originalmente era dulce: su origen era el manjar blanco.</figcaption></figure><figure><img loading="lazy" src="beats/v2-b07.jpg" alt=""><figcaption><b>Sobre la mesa</b>Cuando llegó al Perú, reemplazamos el azúcar por ají amarillo y las almendras por pecanas.</figcaption></figure><figure><img loading="lazy" src="beats/v2-b08.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>Así que no sería raro que la receta de antaño sea como te la acabo de contar.</figcaption></figure><figure><img loading="lazy" src="beats/v2-b09.jpg" alt=""><figcaption><b>Pantalla completa</b>Ven a Huáscar a probar este ajicito de gallina. Te prometo que te va a sorprender.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>3</span>Nadie me creía que el ají de gallina podía prepararse así</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v3.jpg" src="vv/v3.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>Este es un ají de gallina distinto: se prepara con ají panca y con un chorrito de jugo de naranja. Nadie me creía que así lo preparaban antiguamente, pero hace tiempo publicamos un video y empezamos a recibir estos comentarios.</p><p><em>(En pantalla: los comentarios reales del video de 2024, de `datos/00-redes-propias.md`, sin nombre o con permiso).</em></p><p><em>(Espacio para que Raúl cuente de dónde surgió la receta y quién se la enseñó).</em></p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v3-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v3-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>Este es un ají de gallina distinto: se prepara con ají panca y con un chorrito de jugo de naranja.</figcaption></figure><figure><img loading="lazy" src="beats/v3-b03.jpg" alt=""><figcaption><b>Recortada</b>Nadie me creía que así lo preparaban antiguamente…</figcaption></figure><figure><img loading="lazy" src="beats/v3-b04.jpg" alt=""><figcaption><b>Texto</b>…pero hace tiempo publicamos un video y empezamos a recibir estos comentarios.</figcaption></figure><figure><img loading="lazy" src="beats/v3-b05.jpg" alt=""><figcaption><b>Texto</b>(sigue la lluvia de comentarios)</figcaption></figure><figure><img loading="lazy" src="beats/v3-b06.jpg" alt=""><figcaption><b>Falta foto</b>Falta: RAÚL CUENTA DE DÓNDE SALIÓ LA RECETA (foto de quien se la enseñó o del recetario, pedir a Raúl)</figcaption></figure><figure><img loading="lazy" src="beats/v3-b07.jpg" alt=""><figcaption><b>Pantalla completa</b>(cierre con el plato)</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>4</span>La cocina tradicional peruana no existe</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v4.jpg" src="vv/v4.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>La cocina tradicional peruana no existe. Al menos, no como la mayoría de gente cree: que un plato se creó en el año 1700 y que hasta ahora mantenemos la receta original exactamente como se preparaba en su época.</p><p>Yo definiría la cocina tradicional peruana como una cocina que no tiene miedo de innovar, de fusionarse y de respetar una tradición mientras prueba cosas nuevas, porque así es como se cocina en las casas. Ese es el verdadero sabor del hogar.</p><p>Y así fue como nació este plato, con el que participamos en Mistura. Le puse de nombre tallarín marisquero y de verdad es uno de mis favoritos. Tiene una mezcla de un sabor bien chifero, porque son tallarines al wok, y bastante de marino por los mariscos.</p><p>Es que como peruanos estamos muy acostumbrados a este tipo de mezclas sin darnos cuenta. Por eso aquí en Huáscar hacemos tallarines a la huancaína con su lomo saltado, tequeños de tamalito verde, una leche de tigre que lleva su shot de cerveza o un trío marino al que llamamos el combate. Somos un país de combinaciones, y vas a encontrar un millón de mezclas que mantienen el sabor del hogar peruano de toda la vida.</p><p>Porque a mí me gusta cocinar como se hacía en mi hogar: mezclando cosas para hacerlas más ricas, no para hacerlas más complejas, ojo. Porque justamente esa es la esencia de la cocina tradicional peruana.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v4-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v4-b02.jpg" alt=""><figcaption><b>En la pizarra</b>La cocina tradicional peruana no existe. Al menos, no como la mayoría cree: que un plato se creó en 1700…</figcaption></figure><figure><img loading="lazy" src="beats/v4-b03.jpg" alt=""><figcaption><b>Sobre papel</b>…y que hasta ahora mantenemos la receta original.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b04.jpg" alt=""><figcaption><b>Sobre la mesa</b>Una cocina que no tiene miedo de innovar, de fusionarse y de respetar una tradición mientras prueba cosas nuevas.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b05.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>Y así fue como nació este plato, con el que participamos en Mistura: el tallarín marisquero.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b06.jpg" alt=""><figcaption><b>Pantalla completa</b>Un sabor bien chifero, porque son tallarines al wok, y bastante de marino por los mariscos.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b07.jpg" alt=""><figcaption><b>Sobre la mesa</b>Tallarines a la huancaína con lomo saltado, tequeños de tamalito verde, leche de tigre con su shot de cerveza, el combate…</figcaption></figure><figure><img loading="lazy" src="beats/v4-b08.jpg" alt=""><figcaption><b>Texto</b>Somos un país de combinaciones.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b09.jpg" alt=""><figcaption><b>Pantalla completa</b>A mí me gusta cocinar como se hacía en mi hogar: mezclando cosas para hacerlas más ricas, no más complejas.</figcaption></figure><figure><img loading="lazy" src="beats/v4-b10.jpg" alt=""><figcaption><b>Pantalla completa</b>Porque justamente esa es la esencia de la cocina tradicional peruana.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>5</span>La chela para la resaca</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v5.jpg" src="vv/v5.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>Ceviche para la resaca es como una Panadol para el dolor de cabeza.</p><p>Es prácticamente una tradición del peruano que, al día siguiente de haber tomado, se come su ceviche, su arroz con mariscos o su leche de tigre. Y por eso se me ocurrió crear esto: una leche de tigre chelera. Para los valientes que quieran probar un sabor un poquito más efervescente y que les guste la comida con un toque achorado.</p><p><em>(Espacio por si Raúl quiere agregar algo sobre la preparación o sobre cómo se le ocurrió).</em></p><p>Visítanos en Huáscar y prueba esta y nuestras otras tres variedades de leche de tigre. Con resaca o sin resaca, sé que te van a vacilar.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v5-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v5-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>Ceviche para la resaca es como una Panadol para el dolor de cabeza.</figcaption></figure><figure><img loading="lazy" src="beats/v5-b03.jpg" alt=""><figcaption><b>Sobre la mesa</b>Al día siguiente de haber tomado, el peruano se come su ceviche, su arroz con mariscos o su leche de tigre.</figcaption></figure><figure><img loading="lazy" src="beats/v5-b04.jpg" alt=""><figcaption><b>Pantalla completa</b>Y por eso se me ocurrió crear esto: una leche de tigre chelera.</figcaption></figure><figure><img loading="lazy" src="beats/v5-b05.jpg" alt=""><figcaption><b>Recortada</b>Para los valientes que quieran probar un sabor un poquito más efervescente…</figcaption></figure><figure><img loading="lazy" src="beats/v5-b06.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>…y que les guste la comida con un toque achorado.</figcaption></figure><figure><img loading="lazy" src="beats/v5-b07.jpg" alt=""><figcaption><b>Falta foto</b>Falta: ESPACIO PARA RAÚL: cómo prepara la chelera o cómo se le ocurrió</figcaption></figure><figure><img loading="lazy" src="beats/v5-b08.jpg" alt=""><figcaption><b>Pantalla completa</b>Visítanos en Huáscar y prueba esta y nuestras otras tres leches de tigre. Con resaca o sin resaca, te van a vacilar.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>6</span>Tequeños de tamalito verde con salsa de seco</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v6.jpg" src="vv/v6.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>Te voy a presentar mis tequeños de tamalito verde, y antes de que sigas scrolleando, dame una oportunidad para explicarte por qué se van a convertir en tu nueva entrada favorita.</p><p>Yo sé que de repente has probado los famosos tequeños de pulpa de cangrejo, o los más clásicos, que sirven en todas partes: tequeños de queso con tu paltita.</p><p>Una vez alguien me dijo que «tequeño» sonaba como «tacaño», y que de repente por eso siempre lo daban como entrada, porque era bien tela. Pero la verdad es que aquí en Huáscar es todo lo contrario: nuestros tequeños están rellenos de puro tamalito verde. La masa que lo envuelve hace que tenga un crocante increíble, y lo coronamos con una salsa de seco. Sí, la misma salsa con la que preparamos el seco de res, pero aquí te la damos para que tengas otro toque de sabor.</p><p>Visítanos en Huáscar y pide tus tequeños de tamalito verde. Compruébalo tú mismo. Te dejo la dirección en la descripción.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v6-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v6-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>Te voy a presentar mis tequeños de tamalito verde. Antes de que sigas scrolleando, dame una oportunidad…</figcaption></figure><figure><img loading="lazy" src="beats/v6-b03.jpg" alt=""><figcaption><b>Texto</b>Yo sé que de repente has probado los de pulpa de cangrejo o los clásicos de queso con tu paltita.</figcaption></figure><figure><img loading="lazy" src="beats/v6-b04.jpg" alt=""><figcaption><b>Texto</b>Una vez alguien me dijo que «tequeño» sonaba como «tacaño», porque era bien tela.</figcaption></figure><figure><img loading="lazy" src="beats/v6-b05.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>Pero en Huáscar es todo lo contrario: nuestros tequeños están rellenos de puro tamalito verde.</figcaption></figure><figure><img loading="lazy" src="beats/v6-b06.jpg" alt=""><figcaption><b>Pantalla completa</b>La masa que lo envuelve hace que tenga un crocante increíble…</figcaption></figure><figure><img loading="lazy" src="beats/v6-b07.jpg" alt=""><figcaption><b>Recortada</b>…y lo coronamos con una salsa de seco, la misma con la que preparamos el seco de res.</figcaption></figure><figure><img loading="lazy" src="beats/v6-b08.jpg" alt=""><figcaption><b>Pantalla completa</b>Visítanos en Huáscar y pide tus tequeños de tamalito verde. Compruébalo tú mismo.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>7</span>¿Por qué Huáscar?</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v7.jpg" src="vv/v7.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>Huáscar es un nombre muy peruano para un restaurante, pero la verdad es que surgió de casualidad. Y me parece alucinante, porque representa el Pacífico, a Grau, lo marino, lo valiente que es el peruano y también su comida.</p><p>Pero el nombre me vino de casualidad. Luego de haber estado un tiempo corto en un mercado de San Juan de Miraflores, cuando abrimos el primer local, un viejito entró por la puerta y me preguntó: «Amigo, ¿la calle Huáscar?».</p><p>Pasa que ahora la calle se llama Varela y Orbegoso, pero antiguamente esa misma calle, donde está el local de Surquillo, era conocida como la calle Huáscar.</p><p>Yo no sé qué habrá estado buscando ese señor, pero a mí me ayudó a encontrar el nombre que iba a marcar todo el futuro de Huáscar.</p><p>Ven a visitarnos y prueba el verdadero sabor de la cocina peruana.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v7-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v7-b02.jpg" alt=""><figcaption><b>Pantalla completa</b>Huáscar es un nombre muy peruano para un restaurante, pero la verdad es que surgió de casualidad.</figcaption></figure><figure><img loading="lazy" src="beats/v7-b03.jpg" alt=""><figcaption><b>Sobre papel</b>Representa el Pacífico, a Grau…</figcaption></figure><figure><img loading="lazy" src="beats/v7-b04.jpg" alt=""><figcaption><b>Pantalla completa</b>…lo marino, lo valiente que es el peruano y también su comida.</figcaption></figure><figure><img loading="lazy" src="beats/v7-b05.jpg" alt=""><figcaption><b>Falta foto</b>Falta: FOTO DEL PUESTO EN EL MERCADO DE SAN JUAN DE MIRAFLORES (pedir a Raúl)</figcaption></figure><figure><img loading="lazy" src="beats/v7-b06.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>Cuando abrimos el primer local, un viejito entró por la puerta y me preguntó: «Amigo, ¿la calle Huáscar?»</figcaption></figure><figure><img loading="lazy" src="beats/v7-b07.jpg" alt=""><figcaption><b>Texto</b>Ahora la calle se llama Varela y Orbegoso, pero antiguamente era la calle Huáscar.</figcaption></figure><figure><img loading="lazy" src="beats/v7-b08.jpg" alt=""><figcaption><b>Sobre papel</b>(el Surquillo de antes)</figcaption></figure><figure><img loading="lazy" src="beats/v7-b09.jpg" alt=""><figcaption><b>Pantalla completa</b>Yo no sé qué habrá estado buscando ese señor, pero a mí me ayudó a encontrar el nombre de Huáscar.</figcaption></figure><figure><img loading="lazy" src="beats/v7-b10.jpg" alt=""><figcaption><b>Pantalla completa</b>Ven a visitarnos y prueba el verdadero sabor de la cocina peruana.</figcaption></figure></div></div></div><!--/vm--></div><div class="vseq"><h3><span>8</span>A la sazón de la abuela no le gana nadie</h3><div class="vmont"><div><div class="vpend"><span>Video nuevo</span>En producción</div></div><div class="vmrest"><details class="gdet" open><summary>Guion</summary><div class="guion"><p>A la sazón de la abuela no le gana nadie.</p><p>A veces pienso que todos los peruanos creemos que la comida de nuestra casa, la de nuestra mamá o la de nuestras abuelitas, es lo máximo, ¿no? Y la verdad es que todos tenemos algo de razón, porque nos terminamos volviendo fanáticos de ese sabor de hogar y lo empezamos a buscar en todas partes.</p><p>Eso es un poco lo que quise hacer con Huáscar: que en nuestra cocina todo se prepare como en casa. Con la receta de la mamá, la sazón de la abuelita, como me acostumbraron a comer a mí. Sin jugar a la comidita, con ingredientes frescos y sirviéndoles a mis clientes de la misma manera en la que a mí me gusta almorzar. Y te aviso que yo soy de buen diente, ¿ah?</p><p>Por eso te quiero invitar: déjame un comentario con la palabra «Huáscar» y te mando la carta para que puedas visitarnos y probar todo lo que tenemos para ti. Porque esta cocina sabe a hogar peruano.</p></div></details></div></div><!--/vm--></div>
+
+<div class="vseq"><h3><span>9</span>Así estemos a 40 grados, se come una rica sopa</h3><div class="vmont"><div><video controls preload="none" playsinline poster="vv/v9.jpg" src="vv/v9.mp4"></video><p class="nota">Con el audio de prueba. Música de referencia.</p></div><div class="vmrest"><details class="gdet"><summary>Guion</summary><div class="guion"><p>¿Por qué las mamás y las abuelas peruanas siempre preparan sopa, así estemos a 40 grados?</p><p>Mira, unas personas dicen que es para regular la temperatura corporal, que tenemos que poner nuestro cuerpo al nivel del clima. Yo creo que simplemente en el Perú tenemos un millón de sopas buenazas y hay que aprovecharlas.</p><p>Así que ya sabes: si nos visitas en Huáscar, al igual que en tu casa, vas a tener para escoger entre un rico aguadito, un sancochado, una sopa criolla tradicional o un menestrón que está bien taipá. Porque por algo es menestrón y no menestrito.</p></div></details><div class="beats"><figure><img loading="lazy" src="beats/v9-b01.jpg" alt=""><figcaption><b>Portada</b>(portada)</figcaption></figure><figure><img loading="lazy" src="beats/v9-b02.jpg" alt=""><figcaption><b>Polaroid sobre foto</b>¿Por qué las mamás y las abuelas peruanas siempre preparan sopa, así estemos a 40 grados?</figcaption></figure><figure><img loading="lazy" src="beats/v9-b03.jpg" alt=""><figcaption><b>Sobre papel</b>Unos dicen que es para regular la temperatura corporal, para poner el cuerpo al nivel del clima.</figcaption></figure><figure><img loading="lazy" src="beats/v9-b04.jpg" alt=""><figcaption><b>Pantalla completa</b>Yo creo que simplemente en el Perú tenemos un millón de sopas buenazas y hay que aprovecharlas.</figcaption></figure><figure><img loading="lazy" src="beats/v9-b05.jpg" alt=""><figcaption><b>Sobre la mesa</b>En Huáscar, igual que en tu casa: aguadito, sancochado, sopa criolla…</figcaption></figure><figure><img loading="lazy" src="beats/v9-b06.jpg" alt=""><figcaption><b>Pantalla completa</b>…o un menestrón bien taipá. Porque por algo es menestrón y no menestrito.</figcaption></figure></div></div></div><!--/vm--></div>
+<details class="cred"><summary>Créditos de las fotos</summary><ul><li>Bistec a lo pobre con arroz, huevo frito y plátano (Lima): Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ABisteck_a_lo_pobre.JPG">fuente</a></li><li>Acuarela de Pancho Fierro, escena limeña, h. 1850: Pancho Fierro, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3ASin_t%C3%ADtulo_-_Pancho_Fierro.jpg">fuente</a></li><li>Calle de Mercaderes, Lima, 1868: sin autor registrado, No known restrictions on publication. · <a href="https://www.loc.gov/pictures/item/2006679729/">fuente</a></li><li>Tacu tacu con bistec a lo pobre (Lima): Luis Tamayo, CC BY-SA 2.0 · <a href="https://www.flickr.com/photos/77887212@N00/16159490199/">fuente</a></li><li>Cuarto de masa de una panadería de Lima, h. 1906: sin autor registrado, No known restrictions on publication. · <a href="https://www.loc.gov/pictures/item/2021640156/">fuente</a></li><li>Tacu tacu montado con huevo frito (Bar Superba, San Isidro): Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ATacu-tacu_Superba_09012010.jpg">fuente</a></li><li>Acuarela de Pancho Fierro: vendedora de carbón con llama, h. 1850: Pancho Fierro, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AUna_india_con_una_llama_vendiendo_carb%C3%B3n_-_Pancho_Fierro.jpg">fuente</a></li><li>Calle de Valladolid, Lima, 1868: Miscellaneous Items in High Demand, PPOC, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3ALima._The_street_of_Valladolid_LCCN2006679734.jpg">fuente</a></li><li>Ají de gallina clásico (amarillo) servido: Feralbt, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3AAj%C3%AD_de_gallina_-_Tradicional.jpg">fuente</a></li><li>Acuarela de Pancho Fierro: tapada limeña, h. 1840: Francisco Fierro (Lima, 1807 - Lima, 187, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AFrancisco_Fierro_-_Tapada_lime%C3%B1a_-_Google_Art_Project.jpg">fuente</a></li><li>Pasta de ají panca: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3APasta_de_aji_panca.jpg">fuente</a></li><li>Ají de gallina con arroz, huevo y aceituna: Dtarazona, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AAj%C3%AD_de_gallina_%28gourmet%29.JPG">fuente</a></li><li>Calle del Palacio, Lima, 1868: sin autor registrado, No known restrictions on publication. · <a href="https://www.loc.gov/pictures/item/2006679715/">fuente</a></li><li>Ajíes amarillos frescos: Luis Tamayo, CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File%3AAji_Amarillo_pepper.jpg">fuente</a></li><li>Pecanas: Scott Bauer, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3APecans.jpg">fuente</a></li><li>Ají de gallina con la crema licuada: Dtarazona, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AAj%C3%AD_de_gallina_3456.JPG">fuente</a></li><li>Página de un recetario manuscrito de 1772: Handwritten cookbook belonging to Martha, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3ASPEC-RARE-MMS-0366_page_10.jpg">fuente</a></li><li>Página ilustrada de revista de cocina, 1908: Internet Archive Book Images, No restrictions · <a href="https://commons.wikimedia.org/wiki/File%3AThe_Boston_Cooking_School_magazine_of_culinary_science_and_domestic_economics_%281908%29_%2814580334927%29.jpg">fuente</a></li><li>Ají de gallina casero: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AAjigallina2018.jpg">fuente</a></li><li>Pollo cocido y deshilachado: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3APollo_deshilachado.jpg">fuente</a></li><li>Ají de gallina con arroz blanco (Huaraz): Dtarazona, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AAj%C3%AD_de_gallina_02052010.JPG">fuente</a></li><li>Pasta de ají panca: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AAj%C3%AD_panca.jpg">fuente</a></li><li>Pasta de ají amarillo: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3APasta_de_aji_amarillo.jpg">fuente</a></li><li>Ceviche de pescado (Lima): Dtarazona, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3ACeviche_de_pescado.JPG">fuente</a></li><li>Botella mochica con ser pez y tumi (siglos V-VII), Museo Metropolitano: , CC0 · <a href="https://commons.wikimedia.org/wiki/File%3AStirrup_spout_bottle_with_fish_demon_and_tumi_MET_63.112.8.jpeg">fuente</a></li><li>Tumbo (curuba), entero y partido: No machine-readable author provided. Fib, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ACuruba.jpg">fuente</a></li><li>Wing Yuen Hing, la firma china más antigua de Ica, h. 1880: Unknown authorUnknown author, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AWing_Yuen_Hing.jpg">fuente</a></li><li>Combinado de chaufa y tallarín saltado: Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ACombinado_casero_%28Chifa%29.JPG">fuente</a></li><li>Portada del Barrio Chino de Lima: lilapagola, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3AEntrada_al_barrio_chino_en_lima%2C_per%C3%BA_-_panoramio.jpg">fuente</a></li><li>Chijaukay (chifa limeño): Dtarazona, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AChijaukay_con_frejolitos.JPG">fuente</a></li><li>Feria Mistura, Lima, 2012: McKay Savage from London, UK, CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File%3APeru_-_Lima_191_-_Mistura_Fiesta_de_Comida_%288148321394%29.jpg">fuente</a></li><li>Leche de tigre servida en vaso: Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ALeche_de_tigre.JPG">fuente</a></li><li>Muelle del Callao con barcos y lanchas, 1907: sin autor registrado, No known restrictions on publication. · <a href="https://www.loc.gov/pictures/item/2021640201/">fuente</a></li><li>Pescadores cerca de la isla El Frontón (Callao): Jon Gudorf Photography, CC BY-SA 2.0 · <a href="https://www.flickr.com/photos/56351377@N06/30175972263/">fuente</a></li><li>Cebiche peruano, Día Nacional del Cebiche, Callao 2023 (GORE Callao): GORE Callao, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AD%C3%8DA_NACIONAL_DEL_CEBICHE_Y_COMIDA_MARINA.jpg">fuente</a></li><li>Puerto del Callao, h. 1917-1919: sin autor registrado, No known restrictions on publication. For information, see &quot;American National Red Cross photograph collection,&quot; http://www.loc.gov/rr/print/res/717_anrc.html · <a href="https://www.loc.gov/pictures/item/2017684149/">fuente</a></li><li>Leche de tigre en feria de La Punta, Callao, 2023: GORE Callao, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AFERTUR_EN_EL_DISTRITO_DE_LA_PUNTA.jpg">fuente</a></li><li>Muelle de pescadores de Chorrillos: Lorena Betta, CC BY 2.0 · <a href="https://www.flickr.com/photos/10570014@N07/3846824450/">fuente</a></li><li>Tequeños recién fritos: Muago, CC0 · <a href="https://commons.wikimedia.org/wiki/File%3ATeque%C3%B1os_fritos.jpg">fuente</a></li><li>Los Teques, Venezuela, 2015: Oscar Costero, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3APanoramica_de_Los_Teques_en_2015.jpg">fuente</a></li><li>Tamal criollo y tamalitos verdes (Lima): Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ATamales_criollo_y_verde_04072010.jpg">fuente</a></li><li>Masa wantán: Susan Slater, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AWonton_wrapper.jpg">fuente</a></li><li>Wantanes armados: , CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3AWontons.JPG">fuente</a></li><li>Tequeños rellenos de lomo saltado (Perú): User:Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3ATequenos_de_lomo_saltado.jpeg">fuente</a></li><li>Seco de carne con frejoles: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3ASeco_de_carne_peru.jpg">fuente</a></li><li>Choclos peruanos: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AChoclos_peruanos_2018.jpg">fuente</a></li><li>Combate de Angamos, óleo de Thomas Somerscales, 1889: Thomas Somerscales, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3ACombate_Naval_de_Angamos.jpg">fuente</a></li><li>Retrato de Miguel Grau (antes de 1879): Unknown authorUnknown author, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AMiguel_Mar%C3%ADa_Grau_Seminario.jpg">fuente</a></li><li>El Huáscar y la Independencia, 1866: Javier de Santiago y Hoppe, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AIronclads_Hu%C3%A1scar_e_Independencia.jpg">fuente</a></li><li>Mercado de Surquillo, 2025: Futuropopular, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3AMercado_de_Surquillo_01.jpg">fuente</a></li><li>Dibujo técnico del Huáscar, 1887: Frederick Kynaston Barnes, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AHu%C3%A1scar_-_Brassey%27s_Naval_Annual_1887.png">fuente</a></li><li>Casas en la calle La Retama, Surquillo: El Surquillano, CC0 · <a href="https://commons.wikimedia.org/wiki/File%3ACalle_La_Retama_Surquillo.jpg">fuente</a></li><li>Interior del Mercado de Surquillo, 2018: Luis Jordan, CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File%3AMdoSurquillo_%285_of_75%29.jpg">fuente</a></li><li>Mesa puesta para el almuerzo familiar del domingo (foto antigua): Barbara Hobbs, CC BY 2.0 · <a href="https://www.flickr.com/photos/35059002@N02/6042058161/">fuente</a></li><li>Cocina de barro y leña en una casa del Perú: Dennis G. Jarvis, CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File%3APeru-116_%282217381309%29.jpg">fuente</a></li><li>Papa a la huancaína: Luis Tamayo, CC BY-SA 2.0 · <a href="https://www.flickr.com/photos/77887212@N00/5622486954/">fuente</a></li><li>Mesa con comida peruana: ines s., CC BY 2.0 · <a href="https://www.flickr.com/photos/25422862@N02/8288598717/">fuente</a></li><li>Cocina antigua color rosado: Jessica G. Park, CC0 1.0 · <a href="https://www.flickr.com/photos/77438762@N00/20239016464/">fuente</a></li><li>Caldo de pollo con arroz, desayuno peruano: Sucram Yef, CC BY 2.0 · <a href="https://www.flickr.com/photos/146200755@N02/49479743272/">fuente</a></li><li>Sopa de menestrón: Dtarazona, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3ASopa_Menestron_2010511.JPG">fuente</a></li><li>Antiguo local de baños en Miraflores, foto Courret: Eugenio Courret, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AMunicipalidad_de_Miraflores_-_Antigo_Local_de_Ba%C3%B1os_y_Residencia_del_Sr._Felipe_Barreda_y_Osma_%287395436730%29.jpg">fuente</a></li><li>Chorrillos, balneario, 1907: sin autor registrado, No known restrictions on publication. · <a href="https://www.loc.gov/pictures/item/2021640136/">fuente</a></li><li>Sancochado completo: MiguelAlanCS, CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File%3ASancochado_completo.jpg">fuente</a></li><li>Acuarela de Pancho Fierro: dama bañándose en Chorrillos, h. 1840: Francisco Fierro (Lima, 1807 - Lima, 187, Public domain · <a href="https://commons.wikimedia.org/wiki/File%3AFrancisco_Fierro_-_Lady_bathing_at_Chorrillos_-_Google_Art_Project.jpg">fuente</a></li><li>Caldo de gallina con presa: Gonza Rizzo, CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File%3ACaldo_de_gallina_06092009.jpg">fuente</a></li><li>Plato de menestrón: Dtarazona, CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File%3AMenestron_17062011.jpg">fuente</a></li></ul><p>Las marcadas «con derechos» son solo referencia: hay que licenciarlas antes de usarlas.</p></details>
+</section>
+
+<section>
+<h2>Observa<span class="out">ciones</span></h2>
+<p class="small">Reunión con Christian, 08-12-2026</p>
+<ul class="lines">
+  <li>Raúl, siempre<small>Cada vez que Raúl habla frente a cámara, funciona: el video de la Feria Perú Mucho Gusto (6,000 vistas) y el de los 10 años (13,000 vistas, 57 comentarios), sin pauta. Raúl hablando y, encima, las fotos y Polaroids.</small></li>
+  <li>Barrio con clase<small>Como hablaría la abuela o el tío chacotero, siempre con respeto. Nada de lenguaje de cevichería ni de fútbol, y tampoco el criollo de estampa. El tope: «ceviche sin ají no es ceviche».</small></li>
+  <li>Abuela, no mamá<small>«Mamá» puede leerse mal; «abuela» se lee como recuerdo. Cambia en el video 1, en el claim del video 8 («A mí la que me enseñó a cocinar fue mi abuela») y en el peruanismo 4.</small></li>
+  <li>Lo marino, con cuidado<small>Huáscar, Grau y el mar sí, pero sin parecer cevichería. Sumar clásicos marinos en las stories: ceviche, leche de tigre de ají amarillo.</small></li>
+  <li>Diccionario de peruanismos<small>Posts cortos: ¿por qué tacu tacu?, ¿por qué a lo pobre? Y posts estáticos que salen de los reels, como «Por algo es menestrón y no menestrito».</small></li>
+  <li>Huáscar on / off<small>Stories con fotos del local, sin actuar: la olla prendida («ya prendimos el fuego, te esperamos a las 12»), el teléfono antiguo para reservas, el mozo cansado a las 6 pm («hoy estuvo full»).</small></li>
+  <li>El plato del día, con Raúl<small>Raúl distraído: «¿Qué día es hoy?», y presenta el plato del día. Uno distinto cada día.</small></li>
+  <li>Piezas, no solo referencias<small>Christian quiere ver piezas y videos ya trabajados cada semana. Él prepara un manual gráfico básico (cover, cierre de carruseles y letra a mano).</small></li>
+</ul>
+</section>
+
+<section>
+<h2>Lo que <span class="out">falta</span></h2>
+<ul class="big">
+  <li>Entrevista con Raúl</li>
+  <li>Fotos reales de archivo</li>
+</ul>
+</section>
+
+<script>
+{
+  const secs=document.querySelectorAll('section');
+  if(!('IntersectionObserver' in window)){document.documentElement.classList.remove('js')}
+  else{
+    const io=new IntersectionObserver(es=>{for(const e of es)e.target.classList.toggle('on',e.isIntersecting)},{rootMargin:'-20% 0px -20% 0px',threshold:0});
+    secs.forEach(s=>io.observe(s));
+  }
+}
+</script>
+</body>
+</html>
