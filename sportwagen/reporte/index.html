@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte de campaña · Sportwagen postventa</title>
+<meta name="claude:search" content="Reporte interactivo de una campaña de Meta Ads de postventa de taller automotriz Hyundai, del 17 de noviembre al 7 de diciembre de 2026. Muestra datos generales, costo por conversación y números de cada video, evolución diaria del costo, conclusiones, claves de comunicación y qué cambia en la campaña de diciembre. Diseño limpio en azul y arena con una foto del taller y secciones que aparecen al bajar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#002c5f;--sand:#e4dcd3;--ls:#f6f3f2;--w:#fff;--ink:#111;--mut:#5b5853;--pb:#00aad2;--perf:#aacae6;--red:#e63312;--line:#d9d1c7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--ls);color:var(--ink);font:17px/1.6 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:500;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.6vw,48px);color:var(--blue);margin-bottom:14px}
+h3{font-size:clamp(21px,2.4vw,25px)}
+p{margin:0 0 10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(64px,9vw,110px) 0}
+.lead{color:var(--mut);max-width:62ch}
+.scroll{overflow-x:auto}
+.num{font-weight:500;font-variant-numeric:tabular-nums;line-height:1;letter-spacing:-.02em}
+/* hero */
+.hero{background:var(--blue);color:var(--w);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-height:86vh}
+.hero .txt{padding:clamp(40px,7vw,90px) clamp(18px,5vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.hero .k{font-size:15px;color:var(--perf)}
+.hero h1{font-size:clamp(54px,8.5vw,108px);margin:22px 0 26px}
+.hero .d{font-size:clamp(20px,2.4vw,26px);font-weight:300}
+.hero .s{font-size:15px;color:var(--perf);margin-top:8px}
+.hero .bar{height:4px;width:120px;background:var(--pb);margin-top:34px;transform-origin:left;animation:grow 1.2s .3s both}
+.hero .logo{width:180px;align-self:flex-end}
+.hero .ph{position:relative;overflow:hidden}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;animation:zoom 2.4s ease both}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+@keyframes grow{from{transform:scaleX(0)}}
+nav{position:sticky;top:0;z-index:5;background:rgba(246,243,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:24px;overflow-x:auto;padding-block:15px;scrollbar-width:none}
+nav a{flex:none;color:var(--mut);text-decoration:none;font-size:15px}
+nav a.on{color:var(--blue);font-weight:600}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}@media(max-width:1000px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.kpis{grid-template-columns:minmax(0,1fr)}}
+.kpi{background:var(--w);padding:28px 26px;border-top:3px solid var(--blue)}
+.kpi.hi{background:var(--blue);color:var(--w);border-top-color:var(--pb)}
+.kpi .num{font-size:clamp(44px,5vw,58px);color:var(--blue);white-space:nowrap}
+.kpi.hi .num{color:var(--w)}
+.kpi .l{margin-top:12px;font-weight:500}
+.kpi .s{font-size:14px;color:var(--mut)}
+.kpi.hi .s{color:var(--perf)}
+/* bars */
+.panel{background:var(--w);padding:clamp(20px,3.5vw,40px);margin-top:30px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:34px}
+.tabs button{font:500 15px "Albert Sans",sans-serif;color:var(--blue);background:var(--ls);border:1px solid var(--line);padding:10px 18px;min-height:44px;cursor:pointer;border-radius:2px}
+.tabs button[aria-pressed=true]{background:var(--blue);color:var(--w);border-color:var(--blue)}
+button:focus-visible{outline:2px solid var(--pb);outline-offset:2px}
+.bars{position:relative}
+.br{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 5.5em;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ls)}
+.br .n{font-size:15px}.br .n b{color:var(--blue);margin-right:6px}
+.br .t{height:14px;background:var(--ls)}
+.br .f{height:100%;width:0;background:var(--perf);transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.br .f.g{background:var(--blue)}.br .f.r{background:var(--red)}
+.br .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.rule{position:absolute;top:0;bottom:0;border-left:2px dashed var(--ink);opacity:.35;pointer-events:none}
+.rule span{position:absolute;top:-24px;left:5px;font-size:13px;white-space:nowrap}
+.rule.b span{top:auto;bottom:-24px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--blue);text-align:right;padding:12px 10px;border-bottom:2px solid var(--blue);white-space:nowrap;font-size:13.5px}
+td{padding:13px 10px;border-bottom:1px solid var(--ls);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--w)}
+tr.hl td{background:#eef4fa}
+td.bad{color:var(--red);font-weight:600}td.good{color:var(--blue);font-weight:600}
+.def{font-size:14px;color:var(--mut);margin-top:18px}
+/* meaning */
+.mean{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.mean div{background:var(--sand);padding:26px}
+.mean div:last-child{background:var(--blue);color:var(--w)}
+.mean h3{font-size:19px;font-weight:600;color:var(--blue);margin-bottom:10px}
+.mean div:last-child h3{color:var(--perf)}
+.mean p{font-size:16px;margin:0}
+/* line */
+.chart{position:relative}
+.chart svg{width:100%;display:block;overflow:visible}
+.tip{position:absolute;pointer-events:none;background:var(--blue);color:var(--w);padding:8px 12px;font-size:13px;opacity:0;transition:opacity .2s;white-space:nowrap}
+.tramos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+.tramo{background:var(--w);padding:22px;border-top:3px solid var(--perf)}
+.tramo.x{border-top-color:var(--red)}
+.tramo .num{font-size:40px;color:var(--blue);margin:8px 0 4px}
+.tramo.x .num{color:var(--red)}
+.tramo .d{font-size:14px;color:var(--mut)}
+.note{color:var(--mut);max-width:72ch;margin-top:22px}
+/* conclusions */
+.concl{background:var(--blue);color:var(--w)}
+.concl h2{color:var(--w)}
+.cc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:30px;padding:32px 0;border-top:1px solid rgba(255,255,255,.18)}
+.cc .num{font-size:clamp(44px,6vw,66px);color:var(--w)}
+.cc h3{margin-bottom:8px}
+.cc p{color:var(--perf);margin:0}
+.cc.big{background:var(--w);color:var(--ink);padding:36px clamp(20px,3vw,36px);border:0;margin-top:20px}
+.cc.big .num{color:var(--blue)}
+.cc.big p{color:var(--ink)}
+.cc.big ul{margin:14px 0 0;padding-left:20px}
+.cc.big li{margin-bottom:6px}
+/* keys */
+.keys{margin-top:30px;background:var(--w)}
+.key{border-bottom:1px solid var(--ls)}
+.key button{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:24px clamp(18px,3vw,32px);cursor:pointer;font-size:clamp(20px,2.4vw,25px);font-weight:500;color:var(--blue);min-height:44px}
+.key button::after{content:"+";font-weight:300;font-size:30px;color:var(--pb);transition:transform .4s}
+.key.open button::after{transform:rotate(45deg)}
+.key .b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s ease}
+.key.open .b{grid-template-rows:1fr}
+.key .b>div{overflow:hidden}
+.key .b p{max-width:72ch;padding:0 clamp(18px,3vw,32px) 26px;margin:0;color:var(--mut)}
+.key .b b{color:var(--ink)}
+/* december */
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:34px}
+.dc{background:var(--w);padding:28px;display:flex;flex-direction:column;gap:10px}
+.tag{align-self:flex-start;font-size:13px;font-weight:600;padding:5px 12px;background:var(--ls);color:var(--blue)}
+.tag.n{background:var(--blue);color:var(--w)}
+.tag.k{background:var(--pb);color:var(--blue)}
+.dc h3{color:var(--blue)}
+.dc p{color:var(--mut);margin:0;font-size:16px}
+.dc p b{color:var(--ink)}
+.how{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line)}
+.how div{background:var(--sand);padding:22px}
+.how .num{font-size:34px;color:var(--blue)}
+.how span{display:block;font-size:15px;margin-top:6px}
+footer{background:var(--w);border-top:1px solid var(--line);padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+footer p{font-size:13.5px;color:var(--mut);max-width:70ch;margin:0}
+footer img{width:170px}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.tramos,.how{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .ph{height:46vh;order:-1}.mean,.cc{grid-template-columns:minmax(0,1fr)}.br{grid-template-columns:minmax(0,1fr) 5em}.br .t{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.br .f,.key .b{transition:none}.hero img,.hero .bar{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="txt">
+  <div>
+   <div class="k">Sportwagen · Postventa taller · Meta Ads</div>
+   <h1>Reporte de campaña.</h1>
+   <div class="d">Del 17 de noviembre al 7 de diciembre de 2026</div>
+   <div class="s">Datos tomados de Meta Ads el 07/12/2026</div>
+   <div class="bar"></div>
+  </div>
+  <img class="logo" src="logo-blanco.svg" alt="Hyundai Sportwagen">
+ </div>
+ <div class="ph"><img src="taller.jpg" alt="Hyundai Tucson en el elevador del taller Sportwagen"></div>
+</header>
+
+<nav aria-label="Secciones"><div class="wrap">
+ <a href="#datos">Datos generales</a><a href="#costo">Costo por video</a><a href="#numeros">Números por video</a><a href="#tiempo">En el tiempo</a><a href="#conclusiones">Conclusiones</a><a href="#claves">Claves</a><a href="#diciembre">Diciembre</a>
+</div></nav>
+
+<section id="datos"><div class="wrap">
+ <h2 class="rv">Datos generales.</h2>
+ <p class="lead rv">Campaña de tráfico a WhatsApp con 7 videos. V1, V2 y V4 corren desde el 17/11; V6, V5, V14 y V3 entraron el 26/11.</p>
+ <div class="kpis">
+  <div class="kpi rv"><div class="num" data-to="1160" data-pre="S/ ">S/ 0</div><div class="l">Gasto total</div><div class="s">Planificado: S/ 1,000</div></div>
+  <div class="kpi rv"><div class="num" data-to="286">0</div><div class="l">Conversaciones de WhatsApp</div><div class="s">De 23,915 personas alcanzadas</div></div>
+  <div class="kpi rv"><div class="num" data-to="4.06" data-pre="S/ " data-dec="2">S/ 0</div><div class="l">Costo por conversación</div><div class="s">Promedio de la campaña</div></div>
+  <div class="kpi hi rv"><div class="num" data-to="64" data-suf=" %">0 %</div><div class="l">de las conversaciones vinieron de un solo video</div><div class="s">V1 «¿Cuánto cuesta el mantenimiento?»: 182 conversaciones a S/ 2.12</div></div>
+ </div>
+</div></section>
+
+<section id="costo" style="padding-top:0"><div class="wrap">
+ <h2 class="rv">Costo por conversación, video por video.</h2>
+ <p class="lead rv">Las líneas son las reglas de la pauta: debajo de S/ 2.50 el video sube de presupuesto; arriba de S/ 5.00 se apaga.</p>
+ <div class="panel rv">
+  <div class="tabs" role="group" aria-label="Métrica">
+   <button id="t-costo" aria-pressed="true" data-m="costo">Costo por conversación</button>
+   <button id="t-conv" aria-pressed="false" data-m="conv">Conversaciones</button>
+   <button id="t-gasto" aria-pressed="false" data-m="gasto">Gasto</button>
+  </div>
+  <div class="bars" id="bars"></div>
+ </div>
+ <div class="mean">
+  <div class="rv"><h3>Qué significa</h3><p>Solo V1 quedó debajo de S/ 2.50. V2 se mantuvo cerca del límite. Los otros cinco pasaron los S/ 5.00: cuatro ya se apagaron y V14 se apaga ahora.</p></div>
+  <div class="rv"><h3>Qué aprendimos</h3><p>Los videos que piden «escríbenos y cotiza» costaron S/ 2 a S/ 7. Los que piden «agenda tu cita» o «separa tu Quick Service», de S/ 8 a S/ 34.</p></div>
+  <div class="rv"><h3>Qué haremos en la siguiente</h3><p>Cada video nuevo cierra con un pedido concreto por chat: «escríbenos y cotiza el de tu modelo». Entra con S/ 10 diarios por 5 días y se apaga si pasa S/ 5.00.</p></div>
+ </div>
+</div></section>
+
+<section id="numeros" style="padding-top:0"><div class="wrap">
+ <h2 class="rv">Los números de cada video.</h2>
+ <div class="panel rv"><div class="scroll"><table id="tabla"></table></div>
+ <p class="def"><b>Escriben:</b> de cada 100 que hacen clic, cuántos mandan mensaje. <b>Gancho:</b> de los que ven el video, cuántos pasan el primer cuarto. <b>Lo ven completo:</b> de los que pasan el primer cuarto, cuántos llegan al final. <b>Ya habían escrito:</b> personas que ya tenían chat con el taller.</p></div>
+ <div class="mean">
+  <div class="rv"><h3>Qué significa</h3><p>V1 hace escribir al 60 % de quienes hacen clic y es el que más se ve completo. V2 trae menos conversaciones, pero más largas: el 27 % llega a 3 mensajes. V4 tiene el mejor gancho y aun así casi no hace escribir.</p></div>
+  <div class="rv"><h3>Qué aprendimos</h3><p>Enganchar no basta. Hace escribir una pregunta que se responde en el chat («depende de tu modelo y kilometraje»). Si el video lo responde todo (V5) o habla de nosotros (V3), nadie escribe.</p></div>
+  <div class="rv"><h3>Qué haremos en la siguiente</h3><p>Videos de 20 a 35 s (hoy se miran 4 a 6 s), con el precio «desde» en los primeros segundos para filtrar, y un emoji distinto por video para contar las citas que trae cada uno.</p></div>
+ </div>
+</div></section>
+
+<section id="tiempo" style="padding-top:0"><div class="wrap">
+ <h2 class="rv">Cómo se movió el costo en el tiempo.</h2>
+ <p class="lead rv">Costo por conversación de cada día. Pasa el cursor o toca un punto para ver el día.</p>
+ <div class="panel rv"><div class="chart"><svg id="line" height="320" role="img" aria-label="Costo por conversación diario"></svg><div class="tip" id="tip"></div></div></div>
+ <div class="tramos" id="tramos"></div>
+ <p class="note rv">Las pruebas del 26/11 al 01/12 casi triplicaron el costo. Al apagar V6, V5 y V3, la campaña volvió a su nivel. V1 y V2 se están cansando: V1 pasó de S/ 1.78 a S/ 2.40 por conversación y V2 de S/ 3.67 a S/ 7.22 (antes y después del 26/11). Cada persona ya los vio unas 2.2 veces.</p>
+</div></section>
+
+<section id="conclusiones" class="concl"><div class="wrap">
+ <h2 class="rv">Conclusiones.</h2>
+ <div class="cc rv"><div class="num">182 de 286</div><div><h3>Un video sostiene los resultados.</h3><p>V1 trajo casi dos de cada tres conversaciones, al costo más bajo de la campaña.</p></div></div>
+ <div class="cc rv"><div class="num">«Cotiza»</div><div><h3>Lo que pide el video decide.</h3><p>Pedir algo específico por chat trae conversaciones baratas y medibles. Mandar a agendar o a visitar el taller no hace escribir.</p></div></div>
+ <div class="cc rv"><div class="num">2.2 veces</div><div><h3>Los que funcionan se están cansando.</h3><p>V1 y V2 suben de costo semana a semana. Hacen falta videos nuevos con la misma fórmula.</p></div></div>
+ <div class="cc big rv"><div class="num">10 citas</div><div><h3>10 citas cerradas de 286 conversaciones.</h3><p>Vemos una oportunidad importante en dos frentes:</p><ul><li><b>Filtrar mejor desde el área de ventas</b>, para que el equipo dedique su tiempo a quien sí va a agendar.</li><li><b>Comunicar los costos tentativos de forma más directa</b> en los videos, para que escriba quien ya sabe cuánto cuesta y está dispuesto a pagarlo.</li></ul></div></div>
+</div></section>
+
+<section id="claves"><div class="wrap">
+ <h2 class="rv">Claves de comunicación que dieron mejor resultado.</h2>
+ <div class="keys rv" id="keys"></div>
+</div></section>
+
+<section id="diciembre" style="padding-top:0"><div class="wrap">
+ <h2 class="rv">Qué cambia en la campaña de diciembre.</h2>
+ <p class="lead rv">Se graban videos nuevos con lo que aprendimos. De los anteriores, solo se mantiene el que tiene un costo muy bueno: V1.</p>
+ <div class="dec">
+  <div class="dc rv"><span class="tag">Se mantiene</span><h3>V1 «¿Cuánto cuesta el mantenimiento?»</h3><p>S/ 2.12 por conversación. <b>Sube de presupuesto</b> mientras siga debajo de S/ 2.50.</p></div>
+  <div class="dc rv"><span class="tag n">Nuevo</span><h3>«Tu Hyundai ya tiene 20 mil km.»</h3><p>La fórmula de V1 con el kilometraje y <b>una versión por modelo</b>: Creta, Grand i10 y Tucson.</p></div>
+  <div class="dc rv"><span class="tag n">Nuevo</span><h3>Oferta con fecha de fin.</h3><p>Joel cuenta el <b>mantenimiento + recarga de aire acondicionado de cortesía</b>. Versión Navidad hasta el 24 y versión verano desde el 26.</p></div>
+  <div class="dc rv"><span class="tag n">Nuevo</span><h3>Garantía, versión 2.</h3><p>El tema que trae las conversaciones más largas, <b>en 20 segundos</b>.</p></div>
+  <div class="dc rv"><span class="tag n">Nuevo</span><h3>Casos reales.</h3><p>«Llegó este Creta con…»: <b>problema concreto, escáner y arreglo</b>, en lugar de síntomas sueltos.</p></div>
+  <div class="dc rv"><span class="tag n">Nuevo</span><h3>Viajes a la playa.</h3><p>Ángulo de temporada, de <b>jueves a domingo hasta febrero</b>.</p></div>
+  <div class="dc rv"><span class="tag k">Para quien ya nos conoce</span><h3>Videos de valor en retargeting.</h3><p>Técnicos, Clear Mechanic y clientes reales, para las <b>bases de clientes</b> y para quien ya vio los videos o escribió.</p></div>
+ </div>
+ <div class="how rv">
+  <div><div class="num">«Desde»</div><span>Precio tentativo en los primeros 3 segundos, para filtrar</span></div>
+  <div><div class="num">20–35 s</div><span>Duración, con un corte cada 1 o 2 segundos</span></div>
+  <div><div class="num">«Cotiza»</div><span>Cierre: «escríbenos y cotiza el de tu modelo»</span></div>
+  <div><div class="num">1 emoji</div><span>Distinto por video, para contar las citas de cada uno</span></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><p>Datos de Meta Ads copiados el 07/12/2026. «Conversación» es una conversación de WhatsApp iniciada (7 días tras el clic o 1 día tras la vista). La segmentación fue la misma para todos los videos (9 distritos, 28 a 55 años, intereses Hyundai o vehículos), así que las diferencias vienen del video y su texto. Citas cerradas según el área de ventas. Preparado por LAMB.</p><img src="logo-azul.svg" alt="Hyundai Sportwagen"></div></footer>
+
+<script>
+{
+const V=[
+ {c:'V1',t:'¿Cuánto cuesta el mantenimiento?',a:'Precio',g:385.63,cv:182,c3:26,rec:20,cl:303,rep:32998,p25:3655,p100:1028,cpm:10.57,st:'Activo'},
+ {c:'V2',t:'¿Pierdo la garantía?',a:'Garantía',g:316.35,cv:64,c3:17,rec:17,cl:158,rep:20779,p25:3116,p100:566,cpm:13.80,st:'Activo'},
+ {c:'V14',t:'3 señales de mantenimiento',a:'Síntoma (lista)',g:90.47,cv:13,c3:0,rec:2,cl:35,rep:5220,p25:666,p100:125,cpm:15.39,st:'Activo'},
+ {c:'V4',t:'Check engine',a:'Síntoma',g:146.49,cv:18,c3:4,rec:1,cl:54,rep:9654,p25:1636,p100:252,cpm:13.63,st:'Pausado'},
+ {c:'V5',t:'¿Qué aceite le pongo?',a:'Duda técnica',g:60.82,cv:4,c3:0,rec:3,cl:20,rep:4435,p25:572,p100:112,cpm:12.55,st:'Pausado'},
+ {c:'V3',t:'¿Por qué un taller oficial?',a:'Marca',g:57.96,cv:2,c3:1,rec:1,cl:18,rep:3998,p25:253,p100:56,cpm:13.20,st:'Pausado'},
+ {c:'V6',t:'¿Cuánto demora? (Quick Service)',a:'Comodidad',g:102.48,cv:3,c3:2,rec:1,cl:30,rep:5137,p25:629,p100:133,cpm:17.89,st:'Pausado'}
+];
+V.forEach(v=>v.cost=v.g/v.cv);
+const S=n=>'S/ '+n.toLocaleString('es-PE',{minimumFractionDigits:2,maximumFractionDigits:2});
+const P=n=>Math.round(n*100)+' %';
+
+/* bars */
+const bars=document.getElementById('bars');
+let metric='costo',barsSeen=false,rro=null;
+function drawBars(){
+ const val=v=>metric=='costo'?v.cost:metric=='conv'?v.cv:v.g;
+ const list=[...V].sort((a,b)=>metric=='costo'?val(a)-val(b):val(b)-val(a));
+ const max=metric=='costo'?16:Math.max(...list.map(val))*1.04;
+ const fmt=v=>metric=='conv'?String(val(v)):S(val(v));
+ const cls=v=>metric!='costo'?(v.c=='V1'?'g':''):(v.cost<2.5?'g':v.cost>5?'r':'');
+ bars.innerHTML=list.map(v=>`<div class="br"><div class="n"><b>${v.c}</b>${v.t}</div><div class="t"><div class="f ${cls(v)}" data-w="${Math.min(100,val(v)/max*100)}"></div></div><div class="v">${fmt(v)}</div></div>`).join('');
+ if(rro)rro.disconnect();
+ if(metric=='costo'){
+  const t0=bars.querySelector('.t'),rs=[[2.5,'S/ 2.50 sube',''],[5,'S/ 5.00 se apaga','b']].map(([x,l,c])=>{const r=document.createElement('div');r.className='rule '+c;r.innerHTML=`<span>${l}</span>`;bars.appendChild(r);return [r,x]});
+  const place=()=>{const bb=bars.getBoundingClientRect(),tb=t0.getBoundingClientRect();rs.forEach(([r,x])=>r.style.left=(tb.left-bb.left+tb.width*x/max)+'px')};
+  place();rro=new ResizeObserver(place);rro.observe(bars);
+ }
+ if(barsSeen)requestAnimationFrame(()=>bars.querySelectorAll('.f').forEach(f=>f.style.width=f.dataset.w+'%'));
+}
+drawBars();
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{metric=b.dataset.m;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x==b));drawBars()}));
+
+/* table */
+const H=['Video','Ángulo','Gasto','Conversaciones','Costo por conversación','Escriben','Llegaron a 3 mensajes','Costo por conv. de 3+','Ya habían escrito','Gancho','Lo ven completo','CPM','Estado'];
+document.getElementById('tabla').innerHTML='<thead><tr>'+H.map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+V.map(v=>`<tr class="${v.c=='V1'?'hl':''}"><td><b>${v.c}</b> · ${v.t}</td><td>${v.a}</td><td>${S(v.g)}</td><td>${v.cv}</td><td class="${v.cost<2.5?'good':v.cost>5?'bad':''}">${S(v.cost)}</td><td>${P(v.cv/v.cl)}</td><td>${v.c3}</td><td>${v.c3?S(v.g/v.c3):'—'}</td><td>${P(v.rec/v.cv)}</td><td>${P(v.p25/v.rep)}</td><td>${P(v.p100/v.p25)}</td><td>${S(v.cpm)}</td><td>${v.st}</td></tr>`).join('')+'</tbody>';
+
+/* line */
+const D=[['17/11',1,41.00,19],['18/11',1,63.98,21],['19/11',1,48.90,23],['20/11',1,31.31,13],['21/11',1,32.55,11],['22/11',1,34.32,10],['23/11',2,63.25,14],['24/11',2,69.21,14],['25/11',2,49.00,15],['26/11',3,61.82,10],['27/11',3,70.74,11],['28/11',3,81.64,15],['29/11',3,37.05,6],['30/11',3,119.81,14],['01/12',3,125.62,20],['02/12',4,61.78,14],['03/12',4,45.80,16],['04/12',4,36.59,6],['05/12',4,28.52,16],['06/12',4,36.39,12],['07/12',4,20.92,6]];
+const T=[['Arranque','V1, V2 y V4','17/11 al 22/11'],['Mismos 3 videos','desgaste','23/11 al 25/11'],['Pruebas','V6, V5, V14 y V3','26/11 al 01/12'],['Ajuste','V1, V2 y V14','02/12 al 07/12']];
+const svg=document.getElementById('line'),tip=document.getElementById('tip');
+let lineSeen=false;
+function drawLine(){
+ const W=svg.clientWidth,Hh=320,pl=44,pr=10,pt=30,pb=34,step=(W-pl-pr)/(D.length-1);
+ const x=i=>pl+i*step,y=c=>pt+(1-Math.min(c,10)/10)*(Hh-pt-pb);
+ let s='';
+ T.forEach((t,k)=>{const ids=D.map((d,i)=>d[1]==k+1?i:-1).filter(i=>i>=0);const a=Math.max(pl,x(ids[0])-step/2),b=Math.min(W-pr,x(ids[ids.length-1])+step/2);s+=`<rect x="${a}" y="${pt}" width="${b-a}" height="${Hh-pt-pb}" fill="${k==2?'rgba(230,51,18,.07)':k%2?'#f6f3f2':'transparent'}"/><text x="${a+6}" y="${pt-10}" fill="#5b5853" font-size="12">${t[0]}</text>`});
+ [0,2.5,5,7.5,10].forEach(v=>{const r=v==2.5||v==5;s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="${r?'#111':'#e4dcd3'}" stroke-opacity="${r?.35:1}" ${r?'stroke-dasharray="5 5"':''}/><text x="${pl-8}" y="${y(v)+4}" fill="#5b5853" font-size="12" text-anchor="end">${v%1?v.toFixed(2):v}</text>`});
+ [0,5,9,15,20].forEach(i=>s+=`<text x="${x(i)}" y="${Hh-10}" fill="#5b5853" font-size="12" text-anchor="middle">${D[i][0]}</text>`);
+ const pts=D.map((d,i)=>[x(i),y(d[2]/d[3])]);
+ s+=`<path id="lp" d="M${pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' L')}" fill="none" stroke="#002c5f" stroke-width="2.5" stroke-linejoin="round"/>`;
+ s+=pts.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#fff" stroke="#002c5f" stroke-width="2"/><circle cx="${p[0]}" cy="${p[1]}" r="16" fill="transparent" data-i="${i}" style="cursor:pointer"/>`).join('');
+ svg.innerHTML=s;
+ const lp=svg.querySelector('#lp'),len=lp.getTotalLength();
+ lp.style.strokeDasharray=len;lp.style.strokeDashoffset=lineSeen?0:len;
+ svg.querySelectorAll('[data-i]').forEach(c=>{const show=()=>{const d=D[c.dataset.i];tip.innerHTML=`<b>${d[0]}</b> · ${S(d[2]/d[3])} por conversación<br>${S(d[2])} · ${d[3]} conversaciones`;tip.style.opacity=1;let lx=+c.getAttribute('cx')+12;if(lx>W-230)lx-=250;tip.style.left=lx+'px';tip.style.top=(+c.getAttribute('cy')-20)+'px'};c.addEventListener('mouseenter',show);c.addEventListener('click',show);c.addEventListener('mouseleave',()=>tip.style.opacity=0)});
+}
+const lro=new ResizeObserver(drawLine);lro.observe(svg);
+document.getElementById('tramos').innerHTML=T.map((t,k)=>{const r=D.filter(d=>d[1]==k+1),g=r.reduce((s,d)=>s+d[2],0),c=r.reduce((s,d)=>s+d[3],0);return `<div class="tramo ${k==2?'x':''} rv"><div class="d">${t[2]} · ${t[1]}</div><h3 style="margin-top:6px">${t[0]}</h3><div class="num">${S(g/c)}</div><div class="d">${S(g)} · ${c} conversaciones</div></div>`}).join('');
+
+/* keys */
+const K=[
+ ['Abrir con la pregunta exacta que el cliente se hace','Los dos videos que funcionaron preguntan lo que la persona ya tiene en la cabeza: «¿cuánto cuesta?» y «¿pierdo la garantía?». Los que preguntan por un síntoma, un aceite o el tiempo enganchan, pero no hacen escribir.'],
+ ['Mostrar todo lo que recibe','V1 no dice «somos los mejores»: enumera aceite, filtro, escáner, software y lavado. Eso justifica el precio de concesionario. Cuando el video habla de la marca (V3), nadie escribe.'],
+ ['Pedir algo específico y mandar al chat','«Escríbenos y cotiza el mantenimiento de tu Hyundai» salió a <b>S/ 2.12</b>. «Agenda» o «separa» salieron de <b>S/ 8 a S/ 34</b>: no dicen qué preguntar, y lo que pasa después no se puede medir desde el anuncio.'],
+ ['Dejar una pregunta abierta para el chat','V1 dice «depende del modelo y del kilometraje»: la respuesta está en WhatsApp. V5 lo responde todo en el video y nadie escribe.'],
+ ['Un servicio concreto le gana a un mensaje general','En la historia de la cuenta pasa lo mismo: el video del aire acondicionado salió a <b>S/ 2.64</b> por conversación; los mensajes generales y los resúmenes de evento, de <b>S/ 15.52 a S/ 37.33</b>.']
+];
+document.getElementById('keys').innerHTML=K.map((k,i)=>`<div class="key${i==0?' open':''}"><button id="k${i}" aria-expanded="${i==0}">${k[0]}</button><div class="b"><div><p>${k[1]}</p></div></div></div>`).join('');
+document.querySelectorAll('.key button').forEach(b=>b.addEventListener('click',()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o)}));
+
+/* count up + reveal */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fmtN=(n,el)=>{const d=+(el.dataset.dec||0);return (el.dataset.pre||'')+n.toLocaleString('es-PE',{minimumFractionDigits:d,maximumFractionDigits:d})+(el.dataset.suf||'')};
+function count(el){const to=+el.dataset.to;if(reduce){el.textContent=fmtN(to,el);return}const t0=performance.now();const st=t=>{const k=Math.min(1,(t-t0)/1500);el.textContent=fmtN(to*(1-(1-k)**3),el);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;el.classList.add('in');io.unobserve(el);
+ el.querySelectorAll('[data-to]').forEach(count);
+ if(el.querySelector('#bars')){barsSeen=true;el.querySelectorAll('.f').forEach(f=>f.style.width=f.dataset.w+'%')}
+ if(el.querySelector('#line')){lineSeen=true;const lp=svg.querySelector('#lp');if(lp){lp.style.transition=reduce?'none':'stroke-dashoffset 2.2s ease';lp.style.strokeDashoffset=0}}
+}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const links=[...document.querySelectorAll('nav a')];
+const nio=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>nio.observe(s));
+}
+</script>
+</body>
+</html>
