@@ -124,7 +124,7 @@ td.bad{color:var(--red);font-weight:600}td.good{color:var(--blue);font-weight:60
 .dc p b{color:var(--ink)}
 .how{margin-top:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line)}
 .how div{background:var(--sand);padding:22px}
-.how .num{font-size:34px;color:var(--blue)}
+.how .num{font-size:clamp(24px,2.6vw,32px);color:var(--blue);white-space:nowrap}
 .how span{display:block;font-size:15px;margin-top:6px}
 footer{background:var(--w);border-top:1px solid var(--line);padding:34px 0}
 footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
@@ -193,7 +193,7 @@ footer img{width:170px}
  <div class="mean">
   <div class="rv"><h3>Qué significa</h3><p>V1 hace escribir al 60 % de quienes hacen clic y es el que más se ve completo. V2 trae menos conversaciones, pero más largas: el 27 % llega a 3 mensajes. V4 tiene el mejor gancho y aun así casi no hace escribir.</p></div>
   <div class="rv"><h3>Qué aprendimos</h3><p>Enganchar no basta. Hace escribir una pregunta que se responde en el chat («depende de tu modelo y kilometraje»). Si el video lo responde todo (V5) o habla de nosotros (V3), nadie escribe.</p></div>
-  <div class="rv"><h3>Qué haremos en la siguiente</h3><p>Videos de 20 a 35 s (hoy se miran 4 a 6 s), con el precio «desde» en los primeros segundos para filtrar, y un emoji distinto por video para contar las citas que trae cada uno.</p></div>
+  <div class="rv"><h3>Qué haremos en la siguiente</h3><p>Videos de 20 a 35 s (hoy se miran 4 a 6 s), con el precio «desde» en los primeros segundos para filtrar, y 1 identificador distinto por video para contar las citas que trae cada uno.</p></div>
  </div>
 </div></section>
 
@@ -234,7 +234,7 @@ footer img{width:170px}
   <div><div class="num">«Desde»</div><span>Precio tentativo en los primeros 3 segundos, para filtrar</span></div>
   <div><div class="num">20–35 s</div><span>Duración, con un corte cada 1 o 2 segundos</span></div>
   <div><div class="num">«Cotiza»</div><span>Cierre: «escríbenos y cotiza el de tu modelo»</span></div>
-  <div><div class="num">1 emoji</div><span>Distinto por video, para contar las citas de cada uno</span></div>
+  <div><div class="num">1 identificador</div><span>Distinto por video, para contar las citas de cada uno</span></div>
  </div>
 </div></section>
 
